@@ -6,6 +6,10 @@ The project is built around the Dancing Fish Granola Co. Berry Crunch example: t
 
 > **Implementation note:** This is a working decision-support prototype, not a connected large-language-model (LLM) product. It uses explicit text-matching rules and document extraction in the browser. It does not send files or email text to an AI service. The user must verify extracted evidence and approve every final change.
 
+<img width="1920" height="1009" alt="Artwork Revision Brief Builder (127 0 0 1_5173) - Project - Visual Studio Code 03-12-2026 17_51_49" src="https://github.com/user-attachments/assets/ca6968b6-6a95-427c-8a66-7cc5759f26f4" />
+
+
+
 ## Contents
 
 - [The problem this app solves](#the-problem-this-app-solves)
