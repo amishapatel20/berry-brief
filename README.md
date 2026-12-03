@@ -8,6 +8,12 @@ The project is built around the Dancing Fish Granola Co. Berry Crunch example: t
 
 <img width="1920" height="1009" alt="Artwork Revision Brief Builder (127 0 0 1_5173) - Project - Visual Studio Code 03-12-2026 17_51_49" src="https://github.com/user-attachments/assets/ca6968b6-6a95-427c-8a66-7cc5759f26f4" />
 
+<img width="1920" height="1009" alt="Artwork Revision Brief Builder (127 0 0 1_5173) - Project - Visual Studio Code 03-12-2026 17_51_58" src="https://github.com/user-attachments/assets/e325d1c3-5eb7-499a-bbc7-bb47b152c82f" />
+
+
+
+
+
 
 
 ## Contents
