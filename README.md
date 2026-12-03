@@ -1,8 +1,19 @@
 # Artwork Revision Brief Builder
 
 **Live website:** [berry-brief-mu.vercel.app](https://berry-brief-mu.vercel.app)
+<img width="1920" height="1009" alt="Artwork Revision Brief Builder (127 0 0 1_5173) - Project - Visual Studio Code 03-12-2026 17_51_49" src="https://github.com/user-attachments/assets/376ba293-c0b8-4b03-b7d8-e1c0df453344" />
 
-**Source repository:** [amishapatel20/berry-brief](https://github.com/amishapatel20/berry-brief)
+<img width="1920" height="1009" alt="Artwork Revision Brief Builder (127 0 0 1_5173) - Project - Visual Studio Code 03-12-2026 17_51_58" src="https://github.com/user-attachments/assets/3151336e-b281-42b7-8683-3370c49a95b5" />
+
+
+<img width="1920" height="1009" alt="Artwork Revision Brief Builder (127 0 0 1_5173) - Project - Visual Studio Code 03-12-2026 17_52_12" src="https://github.com/user-attachments/assets/80873faf-45a5-466f-b601-a210eb423b3d" />
+
+<img width="1920" height="1009" alt="Artwork Revision Brief Builder (127 0 0 1_5173) - Project - Visual Studio Code 03-12-2026 18_06_20" src="https://github.com/user-attachments/assets/19b1364b-58ec-4118-ac82-47ea17db7f73" />
+
+
+<img width="1920" height="1009" alt="Artwork Revision Brief Builder (127 0 0 1_5173) - Project - Visual Studio Code 03-12-2026 17_52_53" src="https://github.com/user-attachments/assets/7d39079a-d30f-4903-895e-c6af1507f758" />
+<img width="1920" height="1009" alt="Artwork Revision Brief Builder (127 0 0 1_5173) - Project - Visual Studio Code 03-12-2026 17_52_43" src="https://github.com/user-attachments/assets/2b3718a2-30ba-4579-ae9a-0060be1aa3cf" />
+
 
 ## The problem
 
